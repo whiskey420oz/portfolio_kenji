@@ -1,0 +1,29 @@
+{
+  "name": "kenji-decena-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kenji Decena — Information Technology / Network Infrastructure / Cybersecurity professional portfolio.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "lucide-react": "^0.469.0",
+    "next": "15.5.29",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "eslint": "^9.29.0",
+    "eslint-config-next": "15.5.29",
+    "typescript": "^5.5.0"
+  },
+  "overrides": {
+    "postcss": "^8.5.35"
+  }
+}

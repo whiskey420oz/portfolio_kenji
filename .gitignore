@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+.vercel
+/images/
+palo alto ref pic.jpg
+Kenji_Decena_Portfolio_Website_Design_Blueprint.pdf
+homepage-screenshot.jpg
