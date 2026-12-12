@@ -22,7 +22,7 @@ const sourceSerif = Source_Serif_4({
 
 export const metadata: Metadata = {
   // TODO: set NEXT_PUBLIC_SITE_URL to your production domain when deploying.
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://kenjidecena.com"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.kdecena.cv"),
   title: {
     default: "Kenji Decena: Connect. Protect. Engineer.",
     template: "%s | Kenji Decena",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     description:
       "Building practical capabilities across network infrastructure, IT operations, systems administration, and cybersecurity.",
     type: "website",
-    images: [{ url: "/images/hero-presenting.jpg", width: 2400, height: 1600, alt: "Kenji Decena presenting his research project" }],
+    images: [{ url: "/images/hero-presenting.jpg", width: 1920, height: 1080, alt: "Kenji Decena presenting his research project" }],
   },
 };
 
