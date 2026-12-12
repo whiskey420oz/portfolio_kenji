@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Download } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import SpecializationHero from "@/components/SpecializationHero";
 import FeaturedProjects from "@/components/FeaturedProjects";
 import ProjectLibrary from "@/components/ProjectLibrary";
 import Reveal from "@/components/Reveal";
+import ResumePanel from "@/components/ResumePanel";
 import { developmentProjects } from "@/lib/projects";
 import { developmentSkills } from "@/lib/content";
 import { SITE } from "@/lib/site";
@@ -253,43 +254,10 @@ export default function DevelopmentPage() {
         </div>
       </section>
 
-      {/* Development résumé band */}
-      <section aria-label="Development résumé download">
-        <div className="container" style={{ paddingBottom: "clamp(72px, 9vw, 128px)" }}>
-          <Reveal>
-            <div
-              style={{
-                background: "var(--color-obsidian)",
-                color: "#fff",
-                padding: "clamp(32px, 4vw, 52px)",
-                display: "flex",
-                flexWrap: "wrap",
-                gap: 28,
-                alignItems: "center",
-                justifyContent: "space-between",
-              }}
-            >
-              <div style={{ maxWidth: 560 }}>
-                <h2 style={{ fontSize: "clamp(24px, 3vw, 34px)", fontWeight: 700, lineHeight: 1.2 }}>
-                  Dev Career résumé.
-                </h2>
-                <p style={{ marginTop: 12, color: "rgba(255,255,255,0.72)", fontSize: 16, lineHeight: 1.7 }}>
-                  Software development &amp; technical solutions, distinct from the
-                  networking CV, which covers infrastructure and cybersecurity operations.
-                </p>
-              </div>
-              <div className="resume-actions-row">
-                <a className="btn btn-pill" href={SITE.developmentResumePath} download>
-                  <Download aria-hidden="true" /> Kenji_Decena_Development_CV.pdf
-                </a>
-                <a className="btn btn-square-outline-light" href={SITE.networkingResumePath} download>
-                  Networking CV instead
-                </a>
-              </div>
-            </div>
-          </Reveal>
-        </div>
-      </section>
+      {/* Résumé download (shared checkered panel) */}
+      <div className="container" style={{ paddingBottom: "clamp(36px, 5vw, 48px)" }}>
+        <ResumePanel />
+      </div>
 
     </>
   );

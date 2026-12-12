@@ -4,6 +4,7 @@ import Reveal from "@/components/Reveal";
 import SpecializationHero from "@/components/SpecializationHero";
 import FeaturedProjects from "@/components/FeaturedProjects";
 import ExpertiseSection from "@/components/ExpertiseSection";
+import ResumePanel from "@/components/ResumePanel";
 import { networkingProjects } from "@/lib/projects";
 import { SITE } from "@/lib/site";
 
@@ -62,6 +63,10 @@ export default function NetworkingPage() {
       </section>
 
       <ExpertiseSection />
+
+      <div className="container" style={{ paddingBottom: "clamp(36px, 5vw, 48px)" }}>
+        <ResumePanel />
+      </div>
     </>
   );
 }
