@@ -33,7 +33,7 @@ const pathways = [
 
 export default function PathwaysSection() {
   return (
-    <section className="section" id="pathways" aria-labelledby="pathways-heading" style={{ background: "var(--color-warm-white)", paddingTop: "clamp(44px, 6vw, 64px)", paddingBottom: "clamp(44px, 6vw, 64px)" }}>
+    <section className="section" id="pathways" aria-labelledby="pathways-heading" style={{ background: "var(--color-warm-white)", paddingTop: "clamp(36px, 5vw, 52px)", paddingBottom: "clamp(36px, 5vw, 52px)" }}>
       <div className="container">
         <Reveal>
           <div className="expertise-head" style={{ marginBottom: 48 }}>

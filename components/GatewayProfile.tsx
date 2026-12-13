@@ -12,7 +12,7 @@ export default function GatewayProfile() {
       className="section profile"
       id="profile"
       aria-labelledby="gateway-profile-heading"
-      style={{ paddingTop: "clamp(44px, 6vw, 64px)", paddingBottom: "clamp(52px, 7vw, 76px)" }}
+      style={{ paddingTop: "clamp(36px, 5vw, 52px)", paddingBottom: "clamp(40px, 5.5vw, 60px)" }}
     >
       <div className="container">
         <div className="profile-grid">
