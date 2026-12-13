@@ -856,7 +856,7 @@ button {
 .featured-thumb {
   flex: 0 0 96px;
   width: 96px;
-  aspect-ratio: 1 / 1.06;
+  aspect-ratio: 1 / 1;
   overflow: hidden;
 }
 
