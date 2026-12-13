@@ -3,7 +3,7 @@
 import { useRef, useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import type { Project } from "@/lib/projects";
 
 const CARD_STEP = 412; // card width (392) + gap (20)
@@ -97,7 +97,9 @@ export default function FeaturedProjects({
               <span className="featured-body">
                 <span className="featured-cat">{project.category}</span>
                 <span className="featured-name">{project.title}</span>
-                <span className="featured-tech">{project.technologies.slice(0, 3).join(" · ")}</span>
+                <span className="featured-tech">
+                  Case study <ArrowRight size={13} aria-hidden="true" style={{ verticalAlign: "-2px" }} />
+                </span>
               </span>
             </Link>
           ))}
