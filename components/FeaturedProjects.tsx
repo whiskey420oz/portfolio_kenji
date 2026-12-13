@@ -91,6 +91,7 @@ export default function FeaturedProjects({
                   width={236}
                   height={250}
                   sizes="118px"
+                  style={project.thumbPosition ? { objectPosition: project.thumbPosition } : undefined}
                 />
               </span>
               <span className="featured-body">

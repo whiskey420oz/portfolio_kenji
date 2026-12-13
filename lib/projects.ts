@@ -18,6 +18,8 @@ export interface Project {
   imageAlt: string;
   /** Portrait-orientation hero (tall frame instead of the default wide crop). */
   heroPortrait?: boolean;
+  /** object-position for the featured-strip square thumb crop. */
+  thumbPosition?: string;
   status: string;
   overview: string[];
   implementation: string[];
@@ -284,6 +286,7 @@ export const developmentProjects: Project[] = [
       "Provincial Research Forum, SIKAP, Southern Luzon State University, Lucban (December 9, 2026)",
     ],
     image: "/images/project-basa.jpg",
+    thumbPosition: "22% 50%",
     imageAlt: "Kenji Decena presenting the Basa Santa Rosa research at the Provincial Research Forum",
     status: "Award-winning research project, Provincial Research Forum 2026",
     overview: [
