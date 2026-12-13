@@ -4,7 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import Reveal from "@/components/Reveal";
-import { getAdjacentProjects, getProject, projects } from "@/lib/projects";
+import { getAdjacentProjects, getProject, projects, type ProjectScreenshot } from "@/lib/projects";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -195,7 +195,7 @@ export default async function ProjectCaseStudyPage({ params }: PageProps) {
                   </div>
                   <p>Evidence from the project itself.</p>
                   {project.screenshots
-                    .filter((shot) => shot.image)
+                    .filter((shot): shot is ProjectScreenshot & { image: string } => Boolean(shot.image))
                     .map((shot) => (
                       <figure key={shot.caption} className="case-shot">
                         <Image
@@ -225,25 +225,6 @@ export default async function ProjectCaseStudyPage({ params }: PageProps) {
                 )}
                 {next ? (
                   <Link className="case-nav-card is-next" href={`/projects/${next.slug}`}>
-                    <p className="case-nav-label">
-                      Next Project{" "}
-                      <ArrowRight size={13} aria-hidden="true" style={{ verticalAlign: "-2px", marginLeft: 6 }} />
-                    </p>
-                    <p className="case-nav-title">{next.title}</p>
-                  </Link>
-                ) : (
-                  <span />
-                )}
-              </nav>
-            </div>
-          </div>
-        </div>
-      </section>
-
-    </>
-  );
-}
-      <Link className="case-nav-card is-next" href={`/projects/${next.slug}`}>
                     <p className="case-nav-label">
                       Next Project{" "}
                       <ArrowRight size={13} aria-hidden="true" style={{ verticalAlign: "-2px", marginLeft: 6 }} />
