@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowRight, ImagePlus } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import Reveal from "@/components/Reveal";
 import { getAdjacentProjects, getProject, projects } from "@/lib/projects";
 
@@ -45,6 +45,7 @@ export default async function ProjectCaseStudyPage({ params }: PageProps) {
   if (!project) notFound();
 
   const { prev, next } = getAdjacentProjects(slug);
+  const hasDocumentation = project.screenshots.some((s) => s.image);
 
   return (
     <>
@@ -101,7 +102,7 @@ export default async function ProjectCaseStudyPage({ params }: PageProps) {
           <div className="case-layout">
             <aside className="case-toc" aria-label="Case study contents">
               <p className="case-toc-title">Case Study</p>
-              {TOC.map((item) => (
+              {TOC.filter((item) => hasDocumentation || item.id !== "documentation").map((item) => (
                 <a key={item.id} href={`#${item.id}`}>
                   <span>{item.num}</span> {item.label}
                 </a>
@@ -186,41 +187,29 @@ export default async function ProjectCaseStudyPage({ params }: PageProps) {
                 </ul>
               </article>
 
-              <article className="case-section" id="documentation">
-                <div className="case-section-head">
-                  <span className="case-section-num">07</span>
-                  <h2>Screenshots &amp; Technical Documentation</h2>
-                </div>
-                <p>
-                  Implementation evidence belongs in the project, not only in configuration.
-                  The slots below mark where verified screenshots and documentation will be
-                  published as they are prepared.
-                </p>
-                {project.screenshots.map((shot) =>
-                  shot.image ? (
-                    <figure key={shot.caption} className="case-shot">
-                      <Image
-                        src={shot.image}
-                        alt={shot.imageAlt ?? shot.caption}
-                        width={1400}
-                        height={1000}
-                        sizes="(max-width: 920px) 100vw, 760px"
-                      />
-                      <figcaption>{shot.caption}</figcaption>
-                    </figure>
-                  ) : (
-                    <div key={shot.caption} className="shot-slot">
-                      <span className="shot-slot-icon" aria-hidden="true">
-                        <ImagePlus />
-                      </span>
-                      <div>
-                        <p className="shot-slot-caption">{shot.caption}</p>
-                        <p className="shot-slot-note">{shot.placeholder}</p>
-                      </div>
-                    </div>
-                  ),
-                )}
-              </article>
+              {hasDocumentation && (
+                <article className="case-section" id="documentation">
+                  <div className="case-section-head">
+                    <span className="case-section-num">07</span>
+                    <h2>Screenshots &amp; Technical Documentation</h2>
+                  </div>
+                  <p>Evidence from the project itself.</p>
+                  {project.screenshots
+                    .filter((shot) => shot.image)
+                    .map((shot) => (
+                      <figure key={shot.caption} className="case-shot">
+                        <Image
+                          src={shot.image}
+                          alt={shot.imageAlt ?? shot.caption}
+                          width={1400}
+                          height={1000}
+                          sizes="(max-width: 920px) 100vw, 760px"
+                        />
+                        <figcaption>{shot.caption}</figcaption>
+                      </figure>
+                    ))}
+                </article>
+              )}
 
               <nav className="case-nav" aria-label="More projects">
                 {prev ? (
@@ -236,6 +225,25 @@ export default async function ProjectCaseStudyPage({ params }: PageProps) {
                 )}
                 {next ? (
                   <Link className="case-nav-card is-next" href={`/projects/${next.slug}`}>
+                    <p className="case-nav-label">
+                      Next Project{" "}
+                      <ArrowRight size={13} aria-hidden="true" style={{ verticalAlign: "-2px", marginLeft: 6 }} />
+                    </p>
+                    <p className="case-nav-title">{next.title}</p>
+                  </Link>
+                ) : (
+                  <span />
+                )}
+              </nav>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </>
+  );
+}
+      <Link className="case-nav-card is-next" href={`/projects/${next.slug}`}>
                     <p className="case-nav-label">
                       Next Project{" "}
                       <ArrowRight size={13} aria-hidden="true" style={{ verticalAlign: "-2px", marginLeft: 6 }} />

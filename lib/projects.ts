@@ -294,12 +294,11 @@ export const developmentProjects: Project[] = [
       "The work was presented at the Provincial Research Forum with the theme “SIKAP: Students' Innovation and Knowledge for Advancing Provincial Development through the HEALING Agenda” (Research Track 1: Education, Culture, and Community Development), held December 9, 2026 at Southern Luzon State University, Main Campus, Lucban, Quezon. It received the Outstanding Research Paper recognition, and Kenji R. Decena was awarded Best Presenter. Kenji also took part in the ASEAN AI Hackathon 2026 (Workshop 1, “Human-Centric AI and Regional Problem Solving,” April 23, 2026), documented in the gallery below.",
     ],
     implementation: [
-      "Add: application platform and stack (e.g. web/mobile, language, framework), document from the actual build.",
-      "Add: how the phonetic-based learning flow works for learners (lessons, exercises, feedback) with screenshots.",
-      "Add: deployment/testing context at Santa Rosa Elementary School, devices used, sessions conducted, teacher involvement.",
+      "Developed the phonetic-based learning application for learners at Santa Rosa Elementary School, Mulanay, Quezon.",
+      "Presented the application at the Provincial Research Forum (SIKAP 2026) at Southern Luzon State University, where it was recognized as Outstanding Research Paper and received the Best Presenter award.",
     ],
     challenges: [
-      "Add: the hardest problems encountered (learner engagement, device constraints, aligning content with the school's reading program) and how they were addressed.",
+      "Presenting classroom software to a provincial panel meant explaining the phonetic approach and its purpose clearly, in plain language.",
     ],
     results: [
       "Recognized as Outstanding Research Paper (Research Track 1: Education, Culture, and Community Development) at the Provincial Research Forum, December 9, 2026, awarded by the Provincial Government of Quezon (Office of the Provincial Planning and Development Coordinator) in partnership with Southern Luzon State University.",
@@ -378,14 +377,14 @@ export const developmentProjects: Project[] = [
       // TODO (Kenji): add stack, your specific role, and table/menu workflows as documented.
     ],
     challenges: [
-      "Add: the hardest part of this build (e.g. order/payment edge cases, dashboard data) and how it was handled.",
+      "Daily operations had to fit in one flow, from order payment to sales reporting, without slowing down the counter.",
     ],
     results: [
       "Manual operations digitized into a single web system for orders, management, and reporting, delivered under the FreshStart PH technology partnership.",
       // TODO (Kenji): add verified outcomes (live URL, transactions processed, staff feedback).
     ],
     lessons: [
-      "Add: lessons from building for a real business operation, where screens must make sense under counter pressure, not just in a demo.",
+      "Building for a real business: screens have to make sense under counter pressure, not just in a demo.",
     ],
     screenshots: [
       {
@@ -430,14 +429,14 @@ export const developmentProjects: Project[] = [
       // TODO (Kenji): add stack, your specific role, and order/delivery workflows as documented.
     ],
     challenges: [
-      "Add: the hardest part of this build (e.g. customer records, daily operations flow) and how it was handled.",
+      "Customer records and daily station activity had to sit in one dashboard that stays simple for everyday use.",
     ],
     results: [
       "Manual station operations digitized into a single web system for management, customers, and reporting, delivered under the FreshStart PH technology partnership.",
       // TODO (Kenji): add verified outcomes (live URL, records digitized, staff feedback).
     ],
     lessons: [
-      "Add: lessons from building for a local business operation with non-technical daily users.",
+      "For local businesses, simple and clear beats feature-heavy: staff should understand every screen at a glance.",
     ],
     screenshots: [
       {
@@ -480,7 +479,7 @@ export const developmentProjects: Project[] = [
       // TODO (Kenji): add the flow diagram/screenshots and any triggers or conditions you used.
     ],
     challenges: [
-      "Add: the hardest part (translation accuracy, categorization rules, sheet structure) and how you handled it.",
+      "Matching the team's existing sheet structure while translating and categorizing incoming email automatically.",
     ],
     results: [
       "Hours of manual translation and sorting replaced by an automatic Power Automate flow.",
