@@ -2596,6 +2596,13 @@ button {
   font-size: clamp(28px, 3vw, 38px);
 }
 
+/* Laptop/desktop scale: true 80% view (like browser zoom-out), applied in CSS */
+@media (min-width: 1025px) {
+  body {
+    zoom: 0.8;
+  }
+}
+
 /* ---------- Motion layer: parallax glow, particles, marquee, progress ---------- */
 
 /* Homepage hero: JS parallax replaces the CSS drift on this variant */
